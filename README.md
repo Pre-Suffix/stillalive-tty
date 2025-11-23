@@ -1,5 +1,8 @@
 # Still Alive recreation in pure TTY
 
+![Project running on cool-retro-term](https://raw.githubusercontent.com/Pre-Suffix/stillalive-tty/refs/heads/main/example.png)
+*stillalive-tty running on [cool-retro-term](https://github.com/Swordfish90/cool-retro-term)*
+
 This is a recreation of the Still Alive end credits from the original Portal game made in pure TTY and ANSI escape sequences.
 
 It uses ffplay in the background to play the Still Alive track, which should be located at ./stillali.mp3
